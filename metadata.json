@@ -1,0 +1,6 @@
+{
+  "name": "Algoritmos y Diagramas de Flujo · 4to Año",
+  "description": "Presentación interactiva de alto impacto sobre algoritmos, descomposición de problemas y simulación de diagramas de flujo para 4to año de bachillerato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
